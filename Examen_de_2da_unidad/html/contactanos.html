@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - Regiones del Perú</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/contactanos.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="regiones.html">Regiones</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contactanos.html">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Formulario de Contacto</h2>
+
+        <div class="caja-formulario">
+            <form action="#" method="POST">
+
+                <!-- Elemento 1: INPUT (Nombre) -->
+                <div class="campo">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre aquí" required>
+                </div>
+
+                <!-- Elemento 2: SELECT (Región Favorita) -->
+                <div class="campo">
+                    <label for="region">¿Cuál es tu región favorita?</label>
+                    <select id="region" name="region">
+                        <option value="">-- Selecciona una opción --</option>
+                        <option value="costa">Costa</option>
+                        <option value="sierra">Sierra</option>
+                        <option value="selva">Selva</option>
+                    </select>
+                </div>
+
+                <!-- Elemento 3: TEXTAREA (Mensaje) -->
+                <div class="campo">
+                    <label for="mensaje">Déjanos un comentario:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..."></textarea>
+                </div>
+
+                <button type="submit" class="boton-enviar">Enviar Mensaje</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-contenedor">
+            <div class="footer-col">
+                <h3>Desarrollado Por</h3>
+                <p><strong>Julio Cesar Diaz Terrones</strong></p>
+                <p>Estudiante de "Republica Federal de Alemania"</p>
+                <p>Curso: Fundamentos de Desarrollo Web</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sobre el Proyecto</h3>
+                <p>Sitio web educativo creado para difundir las maravillas de las 8 regiones naturales del Perú,
+                    aplicando buenas prácticas de diseño web.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Redes Sociales</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Julio Cesar Diaz Terrones - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

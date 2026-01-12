@@ -1,0 +1,42 @@
+.contenido-nosotros {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.texto {
+    flex: 1;
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+.imagen-nosotros {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.placeholder-img {
+    width: 300px;
+    height: 300px;
+    background-color: transparent;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 5px solid #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.placeholder-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .contenido-nosotros {
+        flex-direction: column;
+    }
+}
